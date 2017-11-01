@@ -8,3 +8,4 @@ http://www.cis.uni-muenchen.de/~schmid/tools/LoPar/
 http://www.nltk.org/
 https://explosion.ai/blog/german-model
 http://www.ling.uni-potsdam.de/~kolb/UIMA-chunker.html
+http://developer.zeit.de/index/
